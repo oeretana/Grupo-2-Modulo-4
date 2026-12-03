@@ -2,7 +2,7 @@
 
 > Qué se repite. Se describe con episodios que se pueden observar, no como una carencia, y dice quién gana y quién pierde con la situación actual.
 
-# Análisis del Patrón Objetivo
+## Análisis del Patrón Objetivo
 
 ## 1. ¿Qué se repite? (Episodios observables)
 
