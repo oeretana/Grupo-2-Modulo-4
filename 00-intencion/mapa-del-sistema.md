@@ -1,9 +1,9 @@
 # Mapa del sistema
 
 > Por qué se repite el patrón. Lo sostienen reglas, prácticas y narrativas, y las tres se refuerzan entre sí.
-# Mapa del Sistema EBAIS / EDUS
+## Mapa del Sistema EBAIS / EDUS
 
-# Cancelación de citas en el EBAIS
+## Cancelación de citas en el EBAIS
 
 ## Componentes del sistema
 
